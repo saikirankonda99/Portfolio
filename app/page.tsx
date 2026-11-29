@@ -7,10 +7,10 @@ export default function Home() {
   return (
     <>
       <VideoIntro
-        tagline="Software & AI Engineer"
+        tagline="AI/GenAI & Software Engineer"
         firstName="Sai Kiran"
         lastName="Konda"
-        role="Building data platforms, agentic AI systems, and modern web products."
+        role="Python, SQL & Google Cloud. Building Sales Studio, a private AI analytics pilot."
         scrollToId="about"
       />
       <About />

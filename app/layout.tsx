@@ -12,9 +12,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const TITLE = "Sai Kiran Konda — Software & AI Engineer";
+const TITLE = "Sai Kiran Konda — AI/GenAI & Software Engineer";
 const DESCRIPTION =
-  "Software and AI engineer in the NYC metro area. I build data platforms, agentic AI systems, and modern web products.";
+  "AI and software engineer in the NYC metro area. Python, SQL, FastAPI and Google Cloud. Building Sales Studio, a private guided AI analytics pilot.";
 
 export const metadata: Metadata = {
   title: TITLE,

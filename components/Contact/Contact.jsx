@@ -75,8 +75,10 @@ export default function Contact() {
         </h2>
 
         <p className={styles.copy} data-reveal data-reveal-delay="0.16">
-          Open to full-time roles, contract work, and conversations about
-          interesting problems. Drop me a line.
+          Open to AI/GenAI engineering, full-stack roles and contract work.
+          I am also seeking feedback from people who prepare or review sales reports:
+          a 25-minute private screen-share using fictional data. No business files,
+          database connections or purchase required. Contact me to discuss a session.
         </p>
 
         <div className={styles.links} data-reveal data-reveal-delay="0.24">

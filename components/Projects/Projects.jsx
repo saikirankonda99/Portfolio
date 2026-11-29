@@ -8,10 +8,12 @@ const PROJECTS = [
   {
     id: 'ai-analytics',
     flagship: true,
-    title: 'Agentic AI Analytics Platform',
+    title: 'Sales Studio · Agentic AI Analytics Platform',
     description:
-      'Ask a question in plain English and get an answer drawn from your data — the agent writes the queries, runs them, and explains what it found.',
-    tags: ['Python', 'FastAPI', 'LangGraph', 'OpenAI', 'ChromaDB', 'Redis', 'Streamlit', 'Docker'],
+      'A private guided pilot that turns sales CSVs into deterministic calculations, charts and downloadable reports, with optional AI review. A separate administrator workflow generates and validates read-only SQL against an example database.',
+    evidence: 'Sample-data checks cover customer/admin flows and CSV/Markdown exports. Engineering includes PostgreSQL persistence, durable jobs, execution telemetry, automated tests, monitoring and backup/restore tooling.',
+    scope: 'Early pilot using fictional data. Real-customer reconciliation and connector acceptance remain pending. AI interpretations need human review; sample results are not customer outcomes or proof of enterprise readiness or regulatory certification.',
+    tags: ['Python', 'SQL', 'FastAPI', 'LangGraph', 'OpenAI API', 'PostgreSQL', 'Streamlit', 'pandas', 'Plotly', 'Docker Compose', 'Google Cloud IAP', 'pytest', 'Playwright', 'GitHub Actions'],
     github: 'https://github.com/saikirankonda99/agentic-ai-analytics-platform',
   },
   {
@@ -82,13 +84,15 @@ export default function Projects() {
             >
               {p.flagship && (
                 <span className={styles.flagshipBadge} aria-label="Flagship project">
-                  Flagship
+                  Private guided pilot
                 </span>
               )}
 
               <h3 className={styles.cardTitle}>{p.title}</h3>
 
               <p className={styles.cardDesc}>{p.description}</p>
+              {p.evidence && <p className={styles.cardDesc}>{p.evidence}</p>}
+              {p.scope && <p className={styles.pilotScope}>{p.scope}</p>}
 
               <ul className={styles.tags} aria-label="Technologies">
                 {p.tags.map((tag) => (
@@ -105,6 +109,11 @@ export default function Projects() {
                 View on GitHub
                 <ArrowIcon />
               </a>
+              {p.flagship && (
+                <a href="#contact" className={styles.pilotLink}>
+                  Ask about a guided session <ArrowIcon />
+                </a>
+              )}
             </article>
           ))}
         </div>

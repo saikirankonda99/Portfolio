@@ -24,11 +24,11 @@ const CERTS = [
 ]
 
 const STACK = [
-  { category: 'Languages', items: ['Python', 'TypeScript', 'SQL'] },
-  { category: 'Data',      items: ['PostgreSQL', 'Snowflake', 'dbt', 'Airflow'] },
-  { category: 'Backend',   items: ['FastAPI', 'Docker', 'AWS'] },
-  { category: 'AI',        items: ['LangChain', 'LangGraph', 'OpenAI API'] },
-  { category: 'Frontend',  items: ['React', 'Next.js'] },
+  { category: 'Languages', items: ['Python', 'SQL'] },
+  { category: 'Data', items: ['PostgreSQL', 'SQLite', 'pandas', 'Plotly'] },
+  { category: 'App & AI', items: ['FastAPI', 'Pydantic', 'Streamlit', 'LangGraph', 'OpenAI API'] },
+  { category: 'Cloud', items: ['Docker Compose', 'Google Cloud Compute Engine', 'IAP', 'Secret Manager', 'Cloud Storage', 'Cloud Monitoring'] },
+  { category: 'Quality', items: ['Git', 'GitHub Actions', 'pytest', 'Playwright', 'Ruff'] },
 ]
 
 export default function About() {
@@ -50,10 +50,11 @@ export default function About() {
         </h2>
 
         <p className={styles.bio} data-reveal data-reveal-delay="0.16">
-          Four-plus years across data engineering and full-stack development.
-          I build the pipelines that move and transform data, the agents that
-          reason over it, and the products that put it in front of people.
-          I care about systems that stay maintainable and outputs that are correct.
+          I build software that turns business data into answers people can inspect
+          and check. My current independent project, Sales Studio, combines
+          deterministic sales analysis with optional AI review. It brings together
+          API development, SQL, agent orchestration, cloud deployment and automated
+          testing in a private guided pilot.
         </p>
 
         <div className={styles.grid}>
@@ -99,7 +100,7 @@ export default function About() {
 
         {/* Stack */}
         <div className={styles.stackSection}>
-          <h3 className={styles.colLabel} data-reveal>Stack</h3>
+          <h3 className={styles.colLabel} data-reveal>Tools used in the analytics pilot</h3>
           <div className={styles.stackRows}>
             {STACK.map((row, i) => (
               <div
