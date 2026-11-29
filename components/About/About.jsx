@@ -13,7 +13,7 @@ const EXPERIENCE = [
   {
     role: 'Founder & Engineer',
     company: 'Anjali Boutique',
-    years: 'Jan 2023 – present',
+    years: '2023 – present',
   },
 ]
 
