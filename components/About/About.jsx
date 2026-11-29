@@ -13,14 +13,8 @@ const EXPERIENCE = [
   {
     role: 'Founder & Engineer',
     company: 'Anjali Boutique',
-    years: '2023 – present',
+    years: 'Jan 2023 – present',
   },
-]
-
-const CERTS = [
-  'AWS Cloud Practitioner',
-  'Power BI PL-300',
-  'Tableau Desktop Specialist',
 ]
 
 const STACK = [
@@ -79,7 +73,7 @@ export default function About() {
             </ul>
           </div>
 
-          {/* Right — education + certs */}
+          {/* Right — education */}
           <div className={styles.right}>
             <div data-reveal data-reveal-delay="0.05">
               <h3 className={styles.colLabel}>Education</h3>
@@ -87,14 +81,6 @@ export default function About() {
               <p className={styles.eduSchool}>St. Francis College · Dec 2025</p>
             </div>
 
-            <div className={styles.certBlock} data-reveal data-reveal-delay="0.14">
-              <h3 className={styles.colLabel}>Certifications</h3>
-              <ul className={styles.certList}>
-                {CERTS.map((c) => (
-                  <li key={c} className={styles.certItem}>{c}</li>
-                ))}
-              </ul>
-            </div>
           </div>
         </div>
 
