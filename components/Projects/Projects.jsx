@@ -1,6 +1,8 @@
 'use client'
 
 import { useRef } from 'react'
+import Image from 'next/image'
+import pilotThumbnail from '@/public/images/agentic-ai-private-pilot-thumbnail.png'
 import { useScrollReveal } from '@/hooks/useScrollReveal'
 import styles from './Projects.module.css'
 
@@ -82,6 +84,19 @@ export default function Projects() {
               data-reveal
               data-reveal-delay={String(0.06 + i * 0.1)}
             >
+              {p.flagship && (
+                <figure className={styles.projectCover}>
+                  <Image
+                    src={pilotThumbnail}
+                    alt="Agentic AI Analytics Platform — Sales Studio. Private guided pilot. Fictional data; human-reviewed AI."
+                    sizes="(max-width: 599px) calc(100vw - 106px), (max-width: 1279px) 80vw, 1042px"
+                    className={styles.coverImage}
+                  />
+                  <figcaption className={styles.coverCaption}>
+                    Illustrative cover · Fictional data · AI interpretations require human review
+                  </figcaption>
+                </figure>
+              )}
               {p.flagship && (
                 <span className={styles.flagshipBadge} aria-label="Flagship project">
                   Private guided pilot

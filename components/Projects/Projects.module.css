@@ -87,6 +87,25 @@
   border-top-color: rgba(255, 178, 76, 0.95);
 }
 
+.projectCover {
+  margin: 0 0 1.5rem;
+  min-width: 0;
+}
+
+.coverImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.coverCaption {
+  margin-top: 0.65rem;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
 /* ── flagship badge ──────────────────────────────────────────── */
 
 .flagshipBadge {
